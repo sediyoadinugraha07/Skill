@@ -4,6 +4,7 @@ Entri terbaru di atas. Format: `tanggal | sumber | topik | status | berkas`
 
 | Tanggal | Sumber | Topik | Status | Berkas |
 |---|---|---|---|---|
+| 2026-12-01 | claude-code | Landsat Processor v216: Region Masking multi-temporal membaca folder shapefile, cocok per scene menurut koordinat | berlanjut | sessions/2026-12-01-1800-landsat-processor-v216-region-masking-folder-shp.md |
 | 2026-12-01 | claude-code | Landsat Processor v215: TEI membaca folder shapefile, cocok per scene menurut koordinat | berlanjut | sessions/2026-12-01-1030-landsat-processor-v215-tei-folder-shp.md |
 | 2026-11-30 | claude-code | Landsat Processor v214: TEI baru (selubung kering dan basah dari regresi kuantil), satu scene dan multi-temporal, Excel jurnal | berlanjut | sessions/2026-11-30-2350-landsat-processor-v214-tei-baru.md |
 | 2026-11-30 | claude-code | Landsat Processor v213: tab MODIS LST multi-temporal (BT, emisivitas, W per granul; SCM dan enam MCM) | berlanjut | sessions/2026-11-30-1350-landsat-processor-v213-modis-lst-multitemporal.md |
