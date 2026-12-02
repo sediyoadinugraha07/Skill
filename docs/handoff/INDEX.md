@@ -4,6 +4,7 @@ Entri terbaru di atas. Format: `tanggal | sumber | topik | status | berkas`
 
 | Tanggal | Sumber | Topik | Status | Berkas |
 |---|---|---|---|---|
+| 2026-12-02 | claude-code | Landsat Processor v218: cadangan rantai piksel kering ET (scene LC09 117066 tidak lagi gagal), penyebab diukur | berlanjut | sessions/2026-12-02-1900-landsat-processor-v218-rantai-kering-cadangan.md |
 | 2026-12-01 | claude-code | Landsat Processor v217: Region Masking multi-temporal memakai region mask hasil sebelumnya (tunggal atau folder temporal) | berlanjut | sessions/2026-12-01-2040-landsat-processor-v217-region-mask-reuse.md |
 | 2026-12-01 | claude-code | Landsat Processor v216: Region Masking multi-temporal membaca folder shapefile, cocok per scene menurut koordinat | berlanjut | sessions/2026-12-01-1800-landsat-processor-v216-region-masking-folder-shp.md |
 | 2026-12-01 | claude-code | Landsat Processor v215: TEI membaca folder shapefile, cocok per scene menurut koordinat | berlanjut | sessions/2026-12-01-1030-landsat-processor-v215-tei-folder-shp.md |
